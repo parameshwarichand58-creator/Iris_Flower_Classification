@@ -6,11 +6,15 @@ A machine learning project that classifies Iris flowers into \*\*Setosa, Versico
 
 
 
+\---
+
+
+
 \## 📌 Project Overview
 
 
 
-This project demonstrates a complete machine learning workflow:
+This project demonstrates a complete \*\*machine learning workflow\*\*:
 
 
 
@@ -38,6 +42,10 @@ This project demonstrates a complete machine learning workflow:
 
 
 
+\---
+
+
+
 \## 📊 Dataset
 
 
@@ -46,11 +54,11 @@ The project uses the classic \*\*Iris dataset\*\* containing:
 
 
 
-\* 150 flower samples
+\* \*\*150 flower samples\*\*
 
-\* 4 numerical features
+\* \*\*4 numerical features\*\*
 
-\* 3 target species
+\* \*\*3 target species\*\*
 
 
 
@@ -80,6 +88,10 @@ The project uses the classic \*\*Iris dataset\*\* containing:
 
 
 
+\---
+
+
+
 \## 🤖 Machine Learning Model
 
 
@@ -88,17 +100,21 @@ The project uses the classic \*\*Iris dataset\*\* containing:
 
 
 
-Configuration:
+\### Configuration
 
 
 
-\* Number of estimators: 100
+\* Number of estimators: \*\*100\*\*
 
-\* Random state: 42
+\* Random state: \*\*42\*\*
 
-\* Test size: 20%
+\* Test size: \*\*20%\*\*
 
 \* Stratified train-test split
+
+
+
+\---
 
 
 
@@ -106,19 +122,43 @@ Configuration:
 
 
 
-\*\*Accuracy: 90.00%\*\*
+\### Model Accuracy
 
 
 
-The model successfully classifies the Iris species with 90% accuracy on the test dataset.
+\*\*90.00%\*\*
 
 
 
-\### Example Prediction
+The Random Forest model successfully classifies Iris flower species with \*\*90% accuracy\*\* on the test dataset.
 
 
 
-Input:
+\### Classification Report
+
+
+
+| Species    | Precision | Recall | F1-Score |
+
+| ---------- | --------: | -----: | -------: |
+
+| Setosa     |      1.00 |   1.00 |     1.00 |
+
+| Versicolor |      0.82 |   0.90 |     0.86 |
+
+| Virginica  |      0.89 |   0.80 |     0.84 |
+
+
+
+\---
+
+
+
+\## 🌸 Example Prediction
+
+
+
+\### Input
 
 
 
@@ -136,7 +176,7 @@ Petal Width: 0.2 cm
 
 
 
-Prediction:
+\### Prediction
 
 
 
@@ -145,6 +185,10 @@ Prediction:
 Setosa
 
 ```
+
+
+
+\---
 
 
 
@@ -170,7 +214,11 @@ The Random Forest model identified the following features as important:
 
 
 
-This shows that \*\*petal measurements contribute most strongly to the classification\*\*.
+\*\*Petal Width and Petal Length contribute most strongly to the classification.\*\*
+
+
+
+\---
 
 
 
@@ -178,19 +226,51 @@ This shows that \*\*petal measurements contribute most strongly to the classific
 
 
 
-The project automatically generates:
+The project automatically generates the following visualizations.
 
 
 
-1\. Species Distribution
+\### 1. Species Distribution
 
-2\. Sepal Length vs Sepal Width
 
-3\. Petal Length vs Petal Width
 
-4\. Random Forest Feature Importance
+!\[Species Distribution](species\_distribution.png)
 
-5\. Confusion Matrix
+
+
+\### 2. Sepal Length vs Sepal Width
+
+
+
+!\[Sepal Scatter](sepal\_scatter.png)
+
+
+
+\### 3. Petal Length vs Petal Width
+
+
+
+!\[Petal Scatter](petal\_scatter.png)
+
+
+
+\### 4. Random Forest Feature Importance
+
+
+
+!\[Feature Importance](feature\_importance.png)
+
+
+
+\### 5. Confusion Matrix
+
+
+
+!\[Confusion Matrix](confusion\_matrix.png)
+
+
+
+\---
 
 
 
@@ -220,11 +300,17 @@ Iris\_Flower\_Classification/
 
 ├── confusion\_matrix.png
 
+├── requirements.txt
+
 ├── README.md
 
 └── .gitignore
 
 ```
+
+
+
+\---
 
 
 
@@ -248,23 +334,27 @@ Iris\_Flower\_Classification/
 
 
 
+\---
+
+
+
 \## 🚀 How to Run
 
 
 
-Clone the repository:
+\### 1. Clone the repository
 
 
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/parameshwarichand58-creator/Iris\_Flower\_Classification.git
 
 ```
 
 
 
-Navigate to the project folder:
+\### 2. Navigate to the project folder
 
 
 
@@ -276,19 +366,19 @@ cd Iris\_Flower\_Classification
 
 
 
-Install the required libraries:
+\### 3. Install dependencies
 
 
 
 ```bash
 
-pip install pandas matplotlib seaborn scikit-learn joblib
+pip install -r requirements.txt
 
 ```
 
 
 
-Run the project:
+\### 4. Run the project
 
 
 
@@ -308,6 +398,8 @@ The program will:
 
 \* Display evaluation results
 
+\* Predict an example flower species
+
 \* Save the trained model
 
 \* Generate visualization files
@@ -316,7 +408,11 @@ The program will:
 
 
 
-\## 🎯 Learning Outcome
+\---
+
+
+
+\## 🎯 Learning Outcomes
 
 
 
@@ -332,13 +428,21 @@ This project demonstrates practical knowledge of:
 
 \* Classification algorithms
 
+\* Train-test splitting
+
 \* Model evaluation
 
 \* Data visualization
 
 \* Feature importance
 
+\* Confusion matrix analysis
+
 \* Model persistence
+
+
+
+\---
 
 
 
